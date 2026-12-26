@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded files
+backend/data/
+data/
+
+# Maven / Java
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
